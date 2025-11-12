@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela HTML</title>
+    <style>
+      table,tr,td,th {
+        border: 2px solid #000;
+        border-collapse: collapse;
+      }
+    </style>
+</head>
+<body>
+  <table border="1" style="border-collapse: collapse;">
+    <tr>
+      <th>Nome</th>
+      <th>CPF</th>
+    </tr>
+    <tr>
+      <td>Nayara Queiroz</td>
+      <td>999.999.999-99</td>
+    </tr>
+    <tr>
+      <td>Matheus Pedrosa</td>
+      <td>111.111.111-11</td>
+    </tr>
+    <tr>
+      <td>Zenith Gurgel</td>
+      <td>222.222.222-22</td>
+    </tr>
+  </table>
+<br><br>
+  <table border="1" style="border-collapse: collapse;">
+    <tr>
+      <th>Frutas</th>
+      <th>Verduras</th>
+      <th>Grãos</th>
+      <th>...</th>
+    </tr>
+    <tr>
+      <td>Maça</td>
+      <td>Alface</td>
+      <td>Arroz</td>
+      <td rowspan="3">3 linhas</td>
+    </tr>
+    <tr>
+      <td>Laranja</td>
+      <td>Beterraba</td>
+      <td>Trigo</td>
+    </tr>
+    <tr>
+      <td colspan="3">3 colunas</td>
+    </tr>
+  </table>
+</body>
+</html>
